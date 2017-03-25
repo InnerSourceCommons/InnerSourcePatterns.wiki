@@ -1,4 +1,6 @@
-## 2017-03-30 (Thursday) Agenda
+## 2017-03-30 (Thursday)
+
+### Agenda
 
 * (25 mins) Go through some basic patterns topics
     * what a problem statement should be
@@ -12,4 +14,19 @@
         * Contracted Contributor / Free Electron
     * Klaas's pattern will be ready for next week (revised, 2nd review)
         * Need to get this on github
-* (If possible) Georg noted Lero guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps KlaaS can share this with us
+* (If possible) Georg noted **** guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps ***** can share this with us
+
+## 2017-03-23 (Thursday)
+
+### Agenda
+* First 20 minutes
+  * Introductions if new people are present
+  * The book on InnerSource Patterns that Daniel is setting up
+  * Expanding the team
+  * Preparations for the Spring Summit
+* Remaining 40 minutes
+  * Nick: Early-Idea "Hiring leverages culture" for initial discussion.
+  * Georg: Contained InnerSource (proven pattern)
+  * ~~Daniel: Change Developers Mindset (unproven idea)~~
+
+### Notes
