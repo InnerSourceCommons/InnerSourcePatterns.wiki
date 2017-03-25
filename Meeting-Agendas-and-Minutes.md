@@ -1,8 +1,9 @@
-## 2017-03-30 (Thursday)
+## Meeting 15 - Define Pattern Fields, Dedicated Community Leader, Common Req's, Contracted Contributor
+2017-03-30 (Thursday)
 
 ### Agenda
 
-* (25 mins) Go through some basic patterns topics
+* (25 mins) Go through some of [Pattern Fields for better definition](/meta/pattern-template.md)
     * what a problem statement should be
     * titling the pattern from the problem name, not the solution name
     * Tags
@@ -16,7 +17,12 @@
         * Need to get this on github
 * (If possible) Georg noted **** guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps ***** can share this with us
 
-## 2017-03-23 (Thursday)
+### Minutes
+
+---
+
+## Meeting 14 - Spring Summit Prep, Hiring leverages culture, Start as Experiment
+2017-03-23 (Thursday)
 
 ### Agenda
 * First 20 minutes
@@ -26,7 +32,7 @@
   * Preparations for the Spring Summit
 * Remaining 40 minutes
   * Nick: Early-Idea "Hiring leverages culture" for initial discussion.
-  * Georg: Contained InnerSource (proven pattern)
+  * Georg: Start as Experiment / Contained InnerSource (proven pattern)
   * ~~Daniel: Change Developers Mindset (unproven idea)~~
 
-### Notes
+### Minutes
