@@ -1,4 +1,4 @@
-# Meeting 15 - Define Pattern Fields, Dedicated Community Leader, Common Req's, Contracted Contributor
+# Meeting 15 - Define Pattern Fields, Dedicated Community Leader
 2017-03-30 (Thursday)
 
 ## Agenda
@@ -18,6 +18,8 @@
 * (If possible) Georg noted **** guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps ***** can share this with us
 
 ## Minutes
+
+None yet
 
 ---
 
