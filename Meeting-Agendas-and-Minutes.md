@@ -15,7 +15,7 @@
         * Contracted Contributor / Free Electron
     * Klaas's pattern will be ready for next week (revised, 2nd review)
         * Need to get this on github
-* (If possible) Georg noted **** guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps ***** can share this with us
+* (If possible) g noted o guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps s can share this with us
 
 ## Minutes
 
@@ -33,70 +33,59 @@ None yet
   * Expanding the team
   * Preparations for the Spring Summit
 * Remaining 40 minutes
-  * Nick: Early-Idea "Hiring leverages culture" for initial discussion.
-  * Georg: Start as Experiment / Contained InnerSource (proven pattern)
-  * ~~Daniel: Change Developers Mindset (unproven idea)~~
+  * k: Early-Idea "Hiring leverages culture" for initial discussion.
+  * g: Start as Experiment / Contained InnerSource (proven pattern)
+  * ~~l: Change Developers Mindset (unproven idea)~~
 
 ## Minutes
 
 ### SUMMARY
-·       Some discussion around the book that Daniel has set up (prototype). The mechanism is great; we need to add a strong disclaimer and note the Creative Commons licensing. Further discussions will likely happen in Geneva.
+·       Some discussion around the book that l has set up (prototype). The mechanism is great; we need to add a strong disclaimer and note the Creative Commons licensing. Further discussions will likely happen in Geneva.
 
-·       Danese mentioned the possibility of using PayPal O’Reilly webinar credit to have us do an InnerSource Patterns webinar with them. The team here is interested in pursuing this (after the Spring Summit).
+·       e mentioned the possibility of using PayPal O’Reilly webinar credit to have us do an InnerSource Patterns webinar with them. The team here is interested in pursuing this (after the Spring Summit).
 
 ·       Our group will pursue getting more patterns ready for possible sharing at the Spring Summit. We will also look into submitting some finished patterns to PLOP or EuroPLOP (for patterns feedback).
 
-·        We spent time with Nick’s pattern idea (early): Hiring Leverages (InnerSource) Culture; and reviewing Georg’s new pattern: Start as Experiment. Georg will bring back Contained InnerSource.
+·        We spent time with k’s pattern idea (early): Hiring Leverages (InnerSource) Culture; and reviewing g’s new pattern: Start as Experiment. g will bring back Contained InnerSource.
 
 ·        Next week’s meeting: same time/day: WebEx: 2017-03-30 (THURS) - 9 AM PDT/11 AM CDT/5 PM CET/6 PM EET/9:30 PM INDIA
 
-•          Go through some basic patterns topics
-–          what a problem statement should be
-–          titling the pattern from the problem name, not the solution name
-–          Tags
-–          grouping similar patterns together
-•          Preparing patterns for Geneva
-–          2 patterns are on the cusp of being done: Nick to highlight these
-–          Klaas's pattern will be ready for next week (revised, 2nd review)
-•          Georg noted Lero guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps KlaaS can share this with us
- 
-
 ### DETAILED DRAFT NOTES
 In attendance
-Tim, Danilo, Georg, Erin, Nick, Bob, David, Padma
+m, o, g, n, k, b, d, a
 
-•          Bob: Christian had some specific comments (from the webinar).
+•          b: Colleague had some specific comments (from the webinar).
 –          "Session was quite good; graphics for the forces were very good."
  
-•          Tim Yao: Nokia Mobile Networks CTO Core and Cloud Innovation. Served 6 years in the Alcatel-Lucent FOSS Executive Committee (open source governance). Now focused on software reuse and open source innovations, including InnerSource.
-•          David Mittman (NASA JPL, head 225 people, 40% of which are in SW dev; 5500 people, 1200 in SW development; NASA's prime center for robotic exploration of the solar system (lots of SW), led some open source projects web-wide (ASF), internally we have a community of teams, want to educate people on open source patterns and practices ) - OODT (data cataloging for science data: bridges different catalog technologies and hierarchies to unify science data). 25% of SW produced in JPL is for space where fault tolerance is critical.
-•          Bob Hanmer - Nokia A&A CTO Performance and Reliability Engineering group; have been doing patterns for a long time (fault tolerance)
-•          Georg Gruetter - Bosch - InnerSource for 8 years; a true space geek ;-)
-•          Nick Yeates - most recently with Red Hat, had two examples of innersource (US Navy; at a university). 2-3 years of InnerSource; an open source community manager in the past. Have been helping out with the patterns community.
-•          Danilo Morais - consulting company in Brazil - developer - leading innersource community here
-•          Erin Bank - CA Technologies; driving innersource program for engineers (make their lives easier, speed up time to market)
-•          Padma Sudarsan - Nokia Mobile Networks CTO Core and Cloud Innovation. Served in Bell Labs and Nokia for many years in various positions. Now focused on software reuse and open source innovations, including InnerSource.
+•          m: Nokia Mobile Networks CTO Core and Cloud Innovation. Served 6 years in the Alcatel-Lucent FOSS Executive Committee (open source governance). Now focused on software reuse and open source innovations, including InnerSource.
+•          d (NASA JPL, head 225 people, 40% of which are in SW dev; 5500 people, 1200 in SW development; NASA's prime center for robotic exploration of the solar system (lots of SW), led some open source projects web-wide (ASF), internally we have a community of teams, want to educate people on open source patterns and practices ) - OODT (data cataloging for science data: bridges different catalog technologies and hierarchies to unify science data). 25% of SW produced in JPL is for space where fault tolerance is critical.
+•          b - Nokia A&A CTO Performance and Reliability Engineering group; have been doing patterns for a long time (fault tolerance)
+•          g - Bosch - InnerSource for 8 years; a true space geek ;-)
+•          k - most recently with Red Hat, had two examples of innersource (US Navy; at a university). 2-3 years of InnerSource; an open source community manager in the past. Have been helping out with the patterns community.
+•          o - consulting company in Brazil - developer - leading innersource community here
+•          n - CA Technologies; driving innersource program for engineers (make their lives easier, speed up time to market)
+•          a - Nokia Mobile Networks CTO Core and Cloud Innovation. Served in Bell Labs and Nokia for many years in various positions. Now focused on software reuse and open source innovations, including InnerSource.
 First 20 minutes
-•           The book on InnerSource Patterns that Daniel is setting up
+•           The book on InnerSource Patterns that l is setting up
 
-–          Nick: Daniel is working with Cedric to get this hosted under Paypal space; can bring in one markdown file that points to other markdown files; then it automatically creates the book. Once we have patterns we can publish, it should be simple
-–          Tim: Some unreviewed patterns appear in the book; we should be careful to have disclaimers so that people won’t misinterpret the contents..
-–          Nick: We have to be careful what is there (it is a proof of concept); he's aware that these patterns aren't even close to being ready for the book.
-–          Tim: Writing a book around the patterns? E.g., Fearless Change had a lot of anecdotes and discussion around each pattern.
-–          Bob: Yes, be careful (patterns not reviewed). But would be useful to extract everything into a PDF (a good thing long term). Patterns should be standalone; think about the reader of the pattern. They will read just the pattern, not the discussion. Fearless change discussions are part of the pattern. But there should be appropriate introductions. Stories should be part of the pattern or people won't read them.
-–          Tim: We should add a disclaimer page to the book (for now).
-–          Bob: Creative Commons license should be on each page.
+–          k: l is working with c to get this hosted under Paypal space; can bring in one markdown file that points to other markdown files; then it automatically creates the book. Once we have patterns we can publish, it should be simple
+–          m: Some unreviewed patterns appear in the book; we should be careful to have disclaimers so that people won’t misinterpret the contents..
+–          k: We have to be careful what is there (it is a proof of concept); he's aware that these patterns aren't even close to being ready for the book.
+–          m: Writing a book around the patterns? E.g., Fearless Change had a lot of anecdotes and discussion around each pattern.
+–          b: Yes, be careful (patterns not reviewed). But would be useful to extract everything into a PDF (a good thing long term). Patterns should be standalone; think about the reader of the pattern. They will read just the pattern, not the discussion. Fearless change discussions are part of the pattern. But there should be appropriate introductions. Stories should be part of the pattern or people won't read them.
+–          m: We should add a disclaimer page to the book (for now).
+–          b: Creative Commons license should be on each page.
 PLOP
-–          Bob: We should take a few of the best, complete patterns to PLOP or EuroPLOP and see what others outside the InnerSource community are thinking; external feedback.
+–          b: We should take a few of the best, complete patterns to PLOP or EuroPLOP and see what others outside the InnerSource community are thinking; external feedback.
 Expanding the team
 •          O'Reilly InnerSource Patterns webinar?
-–          yes, there is interest if Danese wants us to push this
-•          David: Will watch the Webinar youtube and distribute the links internally to folks interested in this topic
-•          Bob: Some progress can be made with the core that exists
-•           Nick: There should be a surge of interest after the summit
+–          yes, there is interest if e wants us to push this
+•          d: Will watch the Webinar youtube and distribute the links internally to folks interested in this topic
+•          b: Some progress can be made with the core that exists
+•           k: There should be a surge of interest after the summit
 
 #### Preparations for the Spring Summit
-•          Tim: 2.5 hours: 1.5 hours in morning; 1 hour in the afternoon (break-out session). Will be in touch to talk about how we will organize this.
+•          m: 2.5 hours: 1.5 hours in morning; 1 hour in the afternoon (break-out session). Will be in touch to talk about how we will organize this.
 •          Georg: might have something to present in Geneva
 •           Erin: Haven't seen the agenda
 
