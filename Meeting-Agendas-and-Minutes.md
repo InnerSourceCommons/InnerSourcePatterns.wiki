@@ -9,11 +9,11 @@
     * Tags
     * grouping similar patterns together
 * (30 mins) Preparing patterns for Geneva
-    * 3 patterns are on the cusp of being done - **Nick to highlight these**
+    * 3 patterns are on the cusp of being done - **k to highlight these**
         * Dedicated Community Leader
         * Common Requirements
         * Contracted Contributor / Free Electron
-    * Klaas's pattern will be ready for next week (revised, 2nd review)
+    * s's pattern will be ready for next week (revised, 2nd review)
         * Need to get this on github
 * (If possible) g noted o guys had a nice InnerSource presentation on the Ford Motor Company in Germany; perhaps s can share this with us
 
