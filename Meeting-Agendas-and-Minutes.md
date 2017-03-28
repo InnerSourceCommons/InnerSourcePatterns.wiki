@@ -119,7 +119,7 @@ m, o, g, n, k, b, d, a
 * g: Talk with xxx; I'm sure they are leveraging InnerSource in their hiring.
 * n: InnerSource as a key component for attracting talent. Some engineers shared that it is a must-have, not a nice-to-have (that there will be code sharing and inner sourcing)
 * k: Millennials are overtaking the job market (majority now)
-* Danilo: This can bring new talents; can also be used to show clients, to bring in new clients (talking about the projects and InnerSource). Open house concepm: bringing in people to tour. People come to me and talk about our InnerSource community. Clients are curious. Many aren't familiar with InnerSource but are fascinated by the concept.
+* o: This can bring new talents; can also be used to show clients, to bring in new clients (talking about the projects and InnerSource). Open house concepm: bringing in people to tour. People come to me and talk about our InnerSource community. Clients are curious. Many aren't familiar with InnerSource but are fascinated by the concept.
 * b: n, I'll be happy to shepherd your pattern
 
 ##### g: Start as Experiment InnerSource (proven pattern)
